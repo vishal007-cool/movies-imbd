@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/movies-imbd/sw.js', { scope: '/movies-imbd/' })})}
